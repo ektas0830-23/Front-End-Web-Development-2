@@ -1,0 +1,2292 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web Development Mentorship</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f8f9fc;
+    color:#222;
+}
+
+/* ================= NAVBAR ================= */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 70px;
+    background:#fff;
+    color:#fff;
+}
+
+header nav a{
+    color:#000;
+    margin:0 15px;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.login-btn{
+    background:transparent;
+    border:1px solid #000;
+    color:#000;
+    padding:8px 18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* ================= HERO ================= */
+.hero{
+    background:linear-gradient(180deg,#6262ff,#13137c);
+    color:#fff;
+    padding:80px 70px;
+    display:flex;
+    gap:40px;
+}
+
+.hero-left{
+    width:55%;
+}
+
+.tag{
+    background:rgb(241, 237, 237);
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    display:inline-block;
+    margin-bottom:15px;
+}
+
+.hero-left h1{
+    font-size:46px;
+    margin-bottom:20px;
+    color:#fff;
+}
+
+.hero-left h1 span{
+    color:#fff;
+}
+
+.hero-left p{
+    font-size:14px;
+    line-height:1.8;
+    margin-bottom:15px;
+      color:#fff;
+}
+
+.stats{
+    display:flex;
+    gap:30px;
+    margin:25px 0;
+}
+
+.stats div{
+    font-size:18px;
+}
+
+.stats small{
+    font-size:12px;
+    opacity:.8;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.blue-btn{
+    background:#ff9800;
+    border:none;
+    padding:14px 22px;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.orange-btn{
+    background:#ff9800;
+    border:none;
+    padding:14px 22px;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* HERO RIGHT */
+.hero-right{
+    width:80%;
+    display:flex;
+    justify-content:center;
+}
+
+.card{
+    background:#fff;
+    color:#f2f0f0;
+    border-radius:18px;
+    padding:20px;
+    width:360px;
+}
+
+.card img{
+    width:90%;
+}
+
+.card-stats{
+    display:flex;
+    justify-content:space-between;
+      color:#000;
+    margin-top:08px;
+}
+
+.card-stats small{
+    font-size:12px;
+    color:#000;
+}
+
+/* ================= APPLY SECTION ================= */
+.apply-section{
+    padding:90px 70px 60px;
+    background:#13137c;
+}
+
+.top-row{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.top-row h2{
+    font-size:40px;
+    max-width:320px;
+     color:#fff;
+}
+
+.cards{
+    display:flex;
+    gap:22px;
+}
+
+
+
+.apply-card img{
+    width:70%;
+    border-radius:10px;
+    margin-bottom:12px;
+}
+
+.apply-card p{
+    font-size:14px;
+    color:#fff;
+}
+
+
+
+.apply-card p{
+    color:#fff;
+    font-weight:600;
+}
+
+/* TEXT */
+.content{
+    max-width:1100px;
+    margin-top:50px;
+}
+
+.content p{
+    font-size:14.5px;
+    line-height:1.9;
+    color:#000
+    margin-bottom:18px;
+}
+
+/* APPLY BAR */
+.apply-bar{
+    background:#e5e7eb;
+    padding:22px;
+    text-align:center;
+}
+
+.apply-bar button{
+    background:none;
+    border:none;
+    color:#070708;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+    .hero, .top-row{
+        flex-direction:column;
+    }
+    .hero-left,.hero-right{
+        width:100%;
+    }
+    .cards{
+        flex-wrap:wrap;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div><strong>   <img src="C:\Users\User\Downloads\header-logo.png"></strong></div>
+    <nav>
+        <a href="#">Online Programs</a>
+        <a href="#">On-Campus</a>
+        <a href="#">Masterclass</a>
+        <a href="#">Resources</a>
+    </nav>
+    <button class="login-btn">Login</button>
+</header>
+
+<section class="hero">
+    <div class="hero-left">
+        <span class="tag">Get Trained | Get Certified | Get Hired</span>
+        <h1>India's Leading Edtech<br><span>Company For Career Skills</span></h1>
+
+       
+        <div class="stats">
+           <ul>
+            <div> ✔ <Medium>Campus Recruitment Trainings</Medium></div>
+            <br>
+            <div> ✔ <Medium>Training with Internship</Medium></div>
+            <br>
+            <div> ✔ <Medium>Pedestal Skill Club</Medium></div>
+            </ul>
+        </div>
+
+        <div class="buttons">
+        
+
+<button class="blue-btn" onclick="openMail('demo')">Book a Demo</button>
+
+            <button class="orange-btn" onclick="alert('Curriculum downloading')">Download Curriculum</button>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <div class="card">
+            <img src="C:\Users\User\Downloads\transform-life-image.png">
+            <div class="card-stats">
+                <div>🔗 50000+<br><small>LinkedIn Jobs</small></div>
+                <div>💼 ₹5 LPA<br><small>Avg Salary</small></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+<div class="apply-bar">
+    <button onclick="openMail('apply')">
+        Apply Now ➜
+    </button>
+</div>
+
+
+
+
+<script src="landing10.js"></script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Why Choose Pedestal Edtech</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ================= SCOPED STYLES ================= */
+.pedestal-section,
+.pedestal-section * {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.pedestal-section {
+    background: linear-gradient(90deg, #1e4db7, #3b2fa3);
+    padding: 60px 30px;
+    color: #fff;
+}
+
+/* HEADING */
+.pedestal-section h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+/* SLIDER CONTAINER */
+.pedestal-slider-container {
+    position: relative;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 70px;
+}
+
+/* SLIDER TRACK */
+.pedestal-slider {
+    display: flex;
+    gap: 30px;
+    transition: transform 0.6s ease-in-out;
+}
+
+/* CARD */
+.pedestal-card {
+    min-width: 260px;
+    background: #fff;
+    color: #000;
+    padding: 30px 22px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.pedestal-card img {
+    width: 52px;
+    margin-bottom: 18px;
+}
+
+.pedestal-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.pedestal-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* SLIDER ARROWS */
+.pedestal-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e4db7;
+    cursor: pointer;
+    z-index: 20;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    user-select: none;
+}
+
+.pedestal-arrow.left {
+    left: 10px;
+}
+
+.pedestal-arrow.right {
+    right: 10px;
+}
+
+/* STATS SECTION */
+.pedestal-stats {
+    margin-top: 60px;
+    padding: 35px 25px;
+    background: linear-gradient(90deg, #1b4fbf, #3d2ea6);
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.35);
+}
+
+.pedestal-stat {
+    text-align: center;
+}
+
+.pedestal-stat h2 {
+    font-size: 36px;
+}
+
+.pedestal-stat p {
+    font-size: 14px;
+}
+
+.pedestal-stat a {
+    font-size: 13px;
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.85;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .pedestal-card {
+        min-width: 85%;
+    }
+    .pedestal-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="pedestal-section">
+    <h1>Why Choose Pedestal Edtech</h1>
+
+    <div class="pedestal-slider-container">
+        <div class="pedestal-arrow left" onclick="pedestalMove(-1)">&#10094;</div>
+        <div class="pedestal-arrow right" onclick="pedestalMove(1)">&#10095;</div>
+
+        <div class="pedestal-slider" id="pedestalSlider">
+
+            <!-- ALL CARDS -->
+            <div class="pedestal-card">
+                <img src="https://img.icons8.com/ios-filled/100/1e4db7/maintenance.png">
+                <h3>Premium Tools Access</h3>
+                <p>Practice with industry-grade tools and job-ready platforms.</p>
+            </div>
+
+            <div class="pedestal-card">
+                <img src="https://img.icons8.com/ios-filled/100/1e4db7/customer-support.png">
+                <h3>1:1 Mentorship</h3>
+                <p>Personal mentors guiding your learning and career growth.</p>
+            </div>
+
+            <div class="pedestal-card">
+                <img src="https://img.icons8.com/ios-filled/100/1e4db7/briefcase.png">
+                <h3>Internship & Placement</h3>
+                <p>Real internships with access to 350+ hiring partners.</p>
+            </div>
+
+            <div class="pedestal-card">
+                <img src="https://img.icons8.com/ios-filled/100/1e4db7/brain.png">
+                <h3>Hands-On Learning</h3>
+                <p>Project-based learning with real-world simulations.</p>
+            </div>
+
+            <div class="pedestal-card">
+                <img src="https://img.icons8.com/ios-filled/100/1e4db7/combo-chart.png">
+                <h3>Career-Centric Support</h3>
+                <p>Resume building, mock interviews & career coaching.</p>
+            </div>
+
+            <div class="pedestal-card">
+                <img src="https://img.icons8.com/ios-filled/100/1e4db7/laptop.png">
+                <h3>Online & Offline Courses</h3>
+                <p>Flexible learning modes designed for your lifestyle.</p>
+            </div>
+
+           
+
+            <div class="pedestal-card">
+                <img src="https://img.icons8.com/ios-filled/100/1e4db7/graduation-cap.png">
+                <h3>Industry-Led Experts</h3>
+                <p>Learn from professionals shaping the tech ecosystem.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="pedestal-stats">
+        <div class="pedestal-stat">
+            <h2>50+</h2>
+            <p>Online Courses</p>
+    
+        </div>
+        <div class="pedestal-stat">
+            <h2>150+</h2>
+            <p>Professional Trainers</p>
+            
+        </div>
+        <div class="pedestal-stat">
+            <h2>33k+</h2>
+            <p>Happy Students</p>
+            
+        </div>
+    </div>
+</section>
+
+<script>
+/* ================= SCOPED JS ================= */
+let pedestalIndex = 0;
+const pedestalSlider = document.getElementById("pedestalSlider");
+const pedestalCards = document.querySelectorAll(".pedestal-card");
+const visibleCards = 3;
+const cardWidth = 290;
+
+function pedestalMove(direction) {
+    pedestalIndex += direction;
+
+    if (pedestalIndex < 0) {
+        pedestalIndex = pedestalCards.length - visibleCards;
+    }
+    if (pedestalIndex > pedestalCards.length - visibleCards) {
+        pedestalIndex = 0;
+    }
+
+    pedestalSlider.style.transform =
+        `translateX(${-pedestalIndex * cardWidth}px)`;
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web Development Curriculum – Pedestal EdTech</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ================= SCOPED STYLES ================= */
+.curriculum,
+.curriculum * {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.curriculum {
+    background: #f6f8fc;
+    padding: 50px 40px;
+    color: #222;
+}
+
+/* HEADER */
+.curriculum-header {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.curriculum-header h1 {
+    font-size: 42px;
+    color: #3a7cc4;
+}
+
+.curriculum-header p {
+    max-width: 850px;
+    margin-top: 15px;
+    color: #555;
+}
+
+/* INFO BAR */
+.info-bar {
+    margin: 40px auto;
+    max-width: 1200px;
+    background: linear-gradient(90deg, #4c4cff, #3b3bd9);
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #fff;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-item span {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* MILESTONE BADGE */
+.milestone-badge {
+    display: inline-block;
+    margin: 40px 0 20px;
+    padding: 10px 18px;
+    background: #8aa9ff;
+    color: #fff;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+/* MODULE CARD */
+.module-card {
+    max-width: 1200px;
+    background: #fff;
+    border-radius: 22px;
+    padding: 35px;
+    margin: auto;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.08);
+}
+
+.module-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.module-header h2 {
+    color: #3a7cc4;
+}
+
+.module-meta {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.module-meta span {
+    font-size: 14px;
+    color: #666;
+}
+
+/* WEEK BOXES */
+.week-grid {
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 20px;
+}
+
+.week-box {
+    background: #1f57c3;
+    color: #fff;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.week-box span {
+    display: inline-block;
+    background: orange;
+    color: #000;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+/* ================= MONTH SLIDER ================= */
+.month-slider-section {
+    margin-top: 80px;
+}
+
+.month-slider-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #3a7cc4;
+}
+
+.month-slider-wrapper {
+    max-width: 1200px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    padding: 0 70px;
+}
+
+.month-slider {
+    display: flex;
+    gap: 30px;
+    transition: transform 0.6s ease;
+}
+
+.month-card {
+    min-width: 280px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.month-card h3 {
+    color: #1f57c3;
+    margin-bottom: 12px;
+}
+
+.month-card ul {
+    padding-left: 18px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* SLIDER ARROWS */
+.month-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    color: #1f57c3;
+}
+
+.month-arrow.left { left: 10px; }
+.month-arrow.right { right: 10px; }
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .month-card { min-width: 85%; }
+    .info-bar { justify-content: center; }
+}
+</style>
+</head>
+
+<body>
+
+<section class="curriculum">
+
+    <div class="curriculum-header">
+        <h1>Web Development Curriculum by Pedestal EdTech</h1>
+        <p>
+            Pedestal EdTech’s industry-aligned Web Development Program transforms beginners into
+            job-ready developers through structured learning, live mentorship, and hands-on projects.
+        </p>
+    </div>
+
+    <div class="info-bar">
+        <div class="info-item">⏱ <span>Program Duration<br><b>24 Weeks</b></span></div>
+        <div class="info-item">🏫 <span>Training Mode<br><b>Online & Offline (Jaipur)</b></span></div>
+        <div class="info-item">🎥 <span>Live Training<br><b>400+ Hours</b></span></div>
+        <div class="info-item">🧠 <span>Hands-on Projects<br><b>23+</b></span></div>
+        <div class="info-item">⭐ <span><b>Placement Assistance</b></span></div>
+    </div>
+
+   
+
+   
+        
+
+  
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>6 Months Web Development Internship</title>
+
+<style>
+/* ===============================
+   WEB DEV INTERNSHIP SLIDER
+   Fully Isolated & Professional
+================================ */
+
+.wd-intern-section {
+  background: linear-gradient(135deg, #1f4fd8, #3b2fa3);
+  padding: 80px 20px;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.wd-intern-title {
+  text-align: center;
+  color: #fff;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+/* Slider Wrapper */
+.wd-intern-slider-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Arrows */
+.wd-intern-arrow {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background: #ffffff;
+  color: #1f4fd8;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  z-index: 5;
+}
+
+.wd-intern-arrow:hover {
+  background: #1f4fd8;
+  color: #fff;
+}
+
+.wd-intern-arrow.left {
+  margin-right: 20px;
+}
+
+.wd-intern-arrow.right {
+  margin-left: 20px;
+}
+
+/* Slider Window */
+.wd-intern-slider-window {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Track */
+.wd-intern-slider-track {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+}
+
+/* Card */
+.wd-intern-card {
+  min-width: 300px;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 36px 28px;
+  margin: 0 14px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.wd-intern-month {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #1f4fd8, #3b2fa3);
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+.wd-intern-card h3 {
+  font-size: 22px;
+  color: #111827;
+  margin-bottom: 14px;
+}
+
+.wd-intern-card p {
+  font-size: 15px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .wd-intern-title {
+    font-size: 30px;
+  }
+  .wd-intern-card {
+    min-width: 260px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="wd-intern-section">
+  <h2 class="wd-intern-title">6-Months Web Development Internship Roadmap</h2>
+
+  <div class="wd-intern-slider-wrapper">
+    <button class="wd-intern-arrow left">&#10094;</button>
+
+    <div class="wd-intern-slider-window">
+      <div class="wd-intern-slider-track">
+
+        <div class="wd-intern-card">
+          <div class="wd-intern-month">Month 1</div>
+          <h3>Web Foundations</h3>
+          <p>HTML5, CSS3, layouts, Flexbox, best coding practices.</p>
+        </div>
+
+        <div class="wd-intern-card">
+          <div class="wd-intern-month">Month 2</div>
+          <h3>JavaScript Basics</h3>
+          <p>Core JS, DOM manipulation, events, mini projects.</p>
+        </div>
+
+        <div class="wd-intern-card">
+          <div class="wd-intern-month">Month 3</div>
+          <h3>Advanced JavaScript</h3>
+          <p>ES6+, APIs, async/await, real-world logic building.</p>
+        </div>
+
+        <div class="wd-intern-card">
+          <div class="wd-intern-month">Month 4</div>
+          <h3>Frontend Framework</h3>
+          <p>React basics, components, hooks, state management.</p>
+        </div>
+
+        <div class="wd-intern-card">
+          <div class="wd-intern-month">Month 5</div>
+          <h3>Backend Essentials</h3>
+          <p>Node.js, REST APIs, authentication, databases.</p>
+        </div>
+
+        <div class="wd-intern-card">
+          <div class="wd-intern-month">Month 6</div>
+          <h3>Capstone & Placement</h3>
+          <p>Major project, deployment, resume & interview prep.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <button class="wd-intern-arrow right">&#10095;</button>
+  </div>
+</section>
+
+<script>
+/* ===============================
+   AUTO + MANUAL SLIDER SCRIPT
+   No Global Pollution
+================================ */
+(function () {
+  const track = document.querySelector(".wd-intern-slider-track");
+  const cards = document.querySelectorAll(".wd-intern-card");
+  const prevBtn = document.querySelector(".wd-intern-arrow.left");
+  const nextBtn = document.querySelector(".wd-intern-arrow.right");
+
+  let index = 0;
+  const gap = 28;
+  const cardWidth = cards[0].offsetWidth + gap;
+  let autoSlide;
+
+  function updateSlider() {
+    track.style.transform = `translateX(-${index * cardWidth}px)`;
+  }
+
+  nextBtn.onclick = () => {
+    index = (index + 1) % cards.length;
+    updateSlider();
+  };
+
+  prevBtn.onclick = () => {
+    index = (index - 1 + cards.length) % cards.length;
+    updateSlider();
+  };
+
+  function startAuto() {
+    autoSlide = setInterval(() => {
+      index = (index + 1) % cards.length;
+      updateSlider();
+    }, 3500);
+  }
+
+  function stopAuto() {
+    clearInterval(autoSlide);
+  }
+
+  track.addEventListener("mouseenter", stopAuto);
+  track.addEventListener("mouseleave", startAuto);
+
+  startAuto();
+})();
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>How Web Development Course Works | Pedestal EdTech</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#0f172a;
+}
+
+/* ================= SECTION ================= */
+.workflow-section{
+    padding:90px 80px;
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+}
+
+/* LEFT */
+.workflow-left{
+    width:40%;
+}
+
+.workflow-left h2{
+    font-size:38px;
+    font-weight:700;
+    line-height:1.3;
+    margin-bottom:35px;
+}
+
+.apply-btn{
+    background:#1d4ed8;
+    color:#fff;
+    border:none;
+    padding:16px 36px;
+    font-size:16px;
+    border-radius:14px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.apply-btn:hover{
+    background:#153bb8;
+}
+
+/* RIGHT */
+.workflow-right{
+    width:60%;
+    display:flex;
+    flex-direction:column;
+    gap:35px;
+    position:relative;
+}
+
+/* STEP CARD */
+.step-card{
+    background:#ffffff;
+    border:1.5px dashed #c7d2fe;
+    border-radius:24px;
+    padding:26px 32px;
+    display:flex;
+    align-items:center;
+    gap:24px;
+    position:relative;
+}
+
+.step-card:nth-child(even){
+    margin-left:60px;
+}
+
+.step-icon{
+    font-size:34px;
+    color:#1d4ed8;
+}
+
+.step-content h3{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.step-content p{
+    font-size:14.5px;
+    color:#475569;
+    line-height:1.7;
+}
+
+/* TAG */
+.tag{
+    background:#fbbf24;
+    color:#000;
+    font-size:12px;
+    font-weight:600;
+    padding:4px 10px;
+    border-radius:12px;
+    margin-left:10px;
+}
+
+/* ARROWS */
+.arrow{
+    position:absolute;
+    right:-18px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:20px;
+    color:#1d4ed8;
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+    .workflow-section{
+        flex-direction:column;
+        padding:60px 30px;
+    }
+
+    .workflow-left,
+    .workflow-right{
+        width:100%;
+    }
+
+    .step-card:nth-child(even){
+        margin-left:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="workflow-section">
+
+    <!-- LEFT -->
+    <div class="workflow-left">
+        <h2>
+            How Does This Web Development Course<br>
+            in Jaipur Work?
+        </h2>
+  
+        <button class="apply-btn" onclick="applyNow()">Apply Now</button>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="workflow-right">
+
+        <div class="step-card">
+            <div class="step-icon">💡</div>
+            <div class="step-content">
+                <h3>
+                    Learn
+                    <span class="tag">Offline Classes</span>
+                </h3>
+                <p>
+                    Upskill yourself by gaining insights from leading professionals'
+                    vast industry experience.
+                </p>
+            </div>
+            <div class="arrow">▶</div>
+        </div>
+
+        <div class="step-card">
+            <div class="step-icon">👍</div>
+            <div class="step-content">
+                <h3>Practice</h3>
+                <p>
+                    Sharpen your skills through assignments, live projects,
+                    regular assessments, and quizzes.
+                </p>
+            </div>
+            <div class="arrow">◀</div>
+        </div>
+
+        <div class="step-card">
+            <div class="step-icon">📝</div>
+            <div class="step-content">
+                <h3>Ask</h3>
+                <p>
+                    Resolve your doubts directly from industry experts
+                    with dedicated 1:1 doubt-clearing sessions.
+                </p>
+            </div>
+            <div class="arrow">▶</div>
+        </div>
+
+        <div class="step-card">
+            <div class="step-icon">🏁</div>
+            <div class="arrow">◀</div>
+            <div class="step-content">
+                <h3>Build</h3>
+                <p>
+                    Craft a strong portfolio and resume, and optimize LinkedIn
+                    to showcase your web development skills.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+function applyNow(){
+    alert("Application process started 🚀");
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tools You Will Learn</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f7ff;
+    color:#0f172a;
+}
+
+/* ================= SECTION ================= */
+.tools-section{
+    padding:80px 20px 100px;
+    text-align:center;
+}
+
+.tools-section h1{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:50px;
+}
+
+/* ================= GRID ================= */
+.tools-grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap:28px;
+}
+
+.tool-card{
+    background:#fff;
+    height:90px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.06);
+    transition:0.3s ease;
+}
+
+.tool-card:hover{
+    transform:translateY(-6px);
+}
+
+/* ================= LOGOS ================= */
+.tool-card img{
+    height:34px;
+}
+
+.tool-card span{
+    font-size:18px;
+    font-weight:500;
+}
+
+/* ================= DOTS ================= */
+.dots{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin:45px 0 40px;
+}
+
+.dot{
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:#9db0ff;
+    opacity:0.6;
+}
+
+.dot.active{
+    background:#1d4ed8;
+    opacity:1;
+}
+
+/* ================= APPLY BUTTON ================= */
+.apply-wrapper{
+    margin-top:30px;   /* 👈 Button shifted down */
+}
+
+.apply-btn{
+    background:#1d4ed8;
+    color:#fff;
+    border:none;
+    padding:16px 48px;
+    font-size:18px;
+    font-weight:600;
+    border-radius:14px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.apply-btn:hover{
+    background:#153dbb;
+    transform:translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+    .tools-grid{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+@media(max-width:600px){
+    .tools-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .tools-section h1{
+        font-size:28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="tools-section">
+
+    <h1>Tools you will learn</h1>
+
+    <div class="tools-grid">
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+            <span>React</span>
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+        </div>
+
+        <div class="tool-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg">
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+            <span>JavaScript</span>
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+            <span>MongoDB</span>
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+            <span>Git</span>
+        </div>
+
+        <div class="tool-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg">
+            <span>Tailwind</span>
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg">
+            <span>Bootstrap</span>
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg">
+            <span>jQuery</span>
+        </div>
+
+    </div>
+
+    <!-- DOTS -->
+    <div class="dots">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+    </div>
+
+    <!-- APPLY BUTTON -->
+    <div class="apply-wrapper">
+        <button class="apply-btn">Apply Now</button>
+    </div>
+
+</section>
+
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pedestal EdTech – Certification Section</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    background:radial-gradient(circle at top left,#0b3cff,#4366f0 60%);
+    color:#408cc3;
+}
+
+/* MAIN SECTION */
+.cert-section{
+    padding:80px 8%;
+    position:relative;
+}
+
+/* HEADING */
+.cert-heading{
+    font-size:42px;
+    font-weight:700;
+    margin-left:360px;
+    margin-bottom:30px;
+}
+
+/* BLUE CARD */
+.cert-card{
+    background:#1e4df3;
+    border-radius:28px;
+    padding:50px 50px 50px 360px;
+    display:flex;
+    gap:50px;
+    align-items:center;
+    position:relative;
+}
+
+/* CERTIFICATE IMAGE */
+.certificate{
+    position:absolute;
+    left:60px;
+    top:-40px;
+    width:290px;
+    background:#408cc3;
+    border-radius:18px;
+    padding:18px;
+    box-shadow:0 30px 60px rgba(239, 233, 233, 0.975);
+}
+
+.certificate img{
+    width:100%;
+    border-radius:12px;
+}
+
+/* FEATURES */
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+
+.feature{
+    color:#efeded;
+}
+
+.icon{
+    width:44px;
+    height:44px;
+    background:rgba(255,255,255,0.15);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.feature h3{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.feature p{
+    font-size:14px;
+    line-height:1.6;
+    color:#faf8f8;
+}
+
+/* DOT PATTERN */
+.dots{
+    position:absolute;
+    right:60px;
+    top:80px;
+    display:grid;
+    grid-template-columns:repeat(5,6px);
+    gap:8px;
+}
+
+.dots span{
+    width:6px;
+    height:6px;
+    background:#040404;
+    border-radius:50%;
+}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+    .cert-heading{
+        margin-left:0;
+        font-size:34px;
+    }
+
+    .cert-card{
+        padding:200px 20px 20px;
+    }
+
+    .certificate{
+        left:50%;
+        transform:translateX(-50%);
+        top:-200px;
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="cert-section">
+
+    <h1 class="cert-heading">
+        Be in the spotlight by getting certified!
+    </h1>
+
+    <div class="cert-card">
+
+        <!-- CERTIFICATE -->
+        <div class="certificate">
+            <img src="C:\Users\User\Downloads\hjkl.png" alt="Certificate">
+        </div>
+
+        <!-- FEATURES -->
+        <div class="features">
+
+            <div class="feature">
+                <div class="icon">📄</div>
+                <h3>Industry-Recognized Certificate</h3>
+                <p>Earn a certificate valued by top companies.</p>
+            </div>
+
+            <div class="feature">
+                <div class="icon">👤</div>
+                <h3>Stand Out in Job Market</h3>
+                <p>Fortify your profile to increase credibility.</p>
+            </div>
+
+            <div class="feature">
+                <div class="icon">💰</div>
+                <h3>Your Passport to Career Growth</h3>
+                <p>Access well-paying web developer positions.</p>
+            </div>
+
+        </div>
+
+        
+
+    </div>
+
+</section>
+
+<script>
+console.log("Pedestal certification section loaded");
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fee Structure – Pedestal Style</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#408cc3;
+}
+
+/* ===== TITLE ===== */
+.section-title{
+    text-align:center;
+    font-size:36px;
+    font-weight:700;
+    margin:60px 0 40px;
+    color:#0b1b3f;
+}
+
+/* ===== MAIN CARD ===== */
+.fee-card{
+    max-width:1200px;
+    margin:0 auto 80px;
+    background:#408cc3;
+    border-radius:26px;
+    padding:40px;
+    display:flex;
+    gap:40px;
+    align-items:center;
+    position:relative;
+}
+
+/* LEFT IMAGE */
+.fee-image{
+    flex:1;
+}
+
+.fee-image img{
+    width:100%;
+    border-radius:22px;
+    object-fit:cover;
+}
+
+/* RIGHT CONTENT */
+.fee-content{
+    flex:1;
+}
+
+.fee-content h3{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:20px;
+    color:#000;
+}
+
+/* CHECKLIST */
+.checklist{
+    list-style:none;
+    margin-bottom:30px;
+}
+
+.checklist li{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:14px;
+    font-size:15px;
+    color:#1f2937;
+}
+
+.check{
+    width:22px;
+    height:22px;
+    background:#22c55e;
+    color:#408cc3;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:14px;
+    font-weight:bold;
+}
+
+/* CTA BUTTON */
+.cta-btn{
+    background:linear-gradient(135deg,#1d4ed8,#2563eb);
+    color:#408cc3;
+    border:none;
+    padding:16px 30px;
+    font-size:16px;
+    font-weight:600;
+    border-radius:14px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cta-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(37,99,235,0.3);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .fee-card{
+        flex-direction:column;
+        padding:25px;
+    }
+
+    .section-title{
+        font-size:28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="section-title">About this program</h1>
+
+<section class="fee-card">
+
+    <!-- LEFT IMAGE -->
+    <div class="fee-image">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1200" alt="Classroom">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="fee-content">
+        <h3>If you are interested for this course:</h3>
+
+        <ul class="checklist">
+            <li>
+                <span class="check">✓</span>
+                <span><strong>Live instruction</strong> from Industry Veterans</span>
+            </li>
+            <li>
+                <span class="check">✓</span>
+                <span><strong>Official certification</strong> in Human Resources</span>
+            </li>
+            <li>
+                <span class="check">✓</span>
+                <span><strong>Vibrant community</strong> just like a College Campus</span>
+            </li>
+            <li>
+                <span class="check">✓</span>
+                <span><strong>Hand-on curriculum</strong> with Real-Life Projects</span>
+            </li>
+        </ul>
+
+    
+    </div>
+
+</section>
+
+</body>
+</html>
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learners Reviews</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f6f8fd;
+}
+
+/* SECTION */
+.testimonial-section {
+  padding: 70px 40px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* HEADER */
+.testimonial-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.testimonial-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2d2f38;
+  margin-bottom: 10px;
+}
+
+.testimonial-header p {
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* GRID */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.testimonial-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+  transition: 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+}
+
+/* PROFILE */
+.profile {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+
+.avatar::before {
+  content: "👤";
+  font-size: 20px;
+}
+
+.profile h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* TEXT */
+.review-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #374151;
+}
+
+@media (max-width: 768px) {
+  .testimonial-header h2 {
+    font-size: 28px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="testimonial-section">
+
+  <div class="testimonial-header">
+    <h2>See what learners are saying</h2>
+    <p>Reviews of Previous Batch learners About Our Web Development Classes in Jaipur</p>
+  </div>
+
+  <div class="testimonial-grid">
+
+    <div class="testimonial-card">
+      <div class="profile">
+        <div class="avatar"></div>
+        <h4>Mansee Deshwal</h4>
+      </div>
+      <p class="review-text">
+      I had the opportunity to intern at Pedestal Technoworld, Jaipur, and it was an enriching experience! The company provides a great environment for learning, with supportive mentors and real-world projects that enhance technical and professional skills.
+      </p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="profile">
+        <div class="avatar"></div>
+        <h4>Kirti Porwal</h4>
+      </div>
+      <p class="review-text">
+        As a B.Tech (CSE) student, I’m currently doing an internship here and having an amazing experience! I’ve been working on exciting projects, including building websites and more, and the team has been incredibly supportive and knowledgeable.
+      </p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="profile">
+        <div class="avatar"></div>
+        <h4>Manvi</h4>
+      </div>
+      <p class="review-text">
+      My internship at Pedestal Techno World Pvt Ltd was a great learning experience. I gained practical skills, worked on real projects, and received helpful guidance. The supportive environment made it a valuable experience for my career growth.
+      </p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="profile">
+        <div class="avatar"></div>
+        <h4>Ekta Sharma</h4>
+      </div>
+      <p class="review-text">
+        My internship at Pedestal Techno World as a Web developer has been an enriching experience. The company provides a supportive environment with knowledgeable mentors who guide you through real-world projects. I had the opportunity to work on hands-on applications, which strengthened my skills in React, Node.js, MongoDB, and Express.js.
+      </p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="profile">
+        <div class="avatar"></div>
+        <h4>Khushi Soni</h4>
+      </div>
+      <p class="review-text">
+        Currently interning in Web development, praises knowledgeable instructor, easy-to-follow materials, responsive management, and smooth professional experience.
+      </p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="profile">
+        <div class="avatar"></div>
+        <h4>Yuvraj</h4>
+      </div>
+      <p class="review-text">
+        My internship at Pedestal EdTech as a Web Development Intern was a valuable learning experience. During the internship, I worked on real-world web projects that helped me strengthen my understanding of HTML, CSS, JavaScript, and responsive design. I gained hands-on experience in building structured web pages, improving UI/UX, and implementing functionality under mentor guidance. The supportive environment and practical approach enhanced my technical skills, problem-solving ability, and confidence, preparing me for industry-level development work.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<script>
+  // JS can be extended later for slider, API reviews, etc.
+  console.log("Testimonials loaded");
+</script>
+
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Footer</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer {
+  background: linear-gradient(180deg, #020b3c, #041a6d);
+  color: #ffffff;
+  padding: 60px 40px 30px;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* TOP GRID */
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-logo h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  font-size: 14px;
+  opacity: 0.85;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* SOCIAL */
+.social-icons a {
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #ffffff;
+  color: #041a6d;
+}
+
+/* LINKS */
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #dbe2ff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ffffff;
+}
+
+/* DIVIDER */
+.footer-divider {
+  margin: 40px 0;
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+}
+
+/* COURSE ROWS */
+.course-section h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.course-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.course-links a {
+  color: #dbe2ff;
+  text-decoration: none;
+}
+
+.course-links span {
+  color: rgba(255,255,255,0.4);
+}
+
+/* BOTTOM */
+.footer-bottom {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- TOP -->
+    <div class="footer-top">
+
+      <div class="footer-logo">
+        <h2><img src="C:\Users\User\Downloads\header-logo.png"></h2>
+        <p> Pedestal techno World Private Limited is an India's Leading Edtech Company. Being an EdTech Company, We are bridging to reduce the gap between industries and Students. We have full scale approach by leveraging content, technology, quality education, industrial real time learning and placement support with mentorship under industry experts. </p>
+
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Contact - +91 9929934909</a></li>
+          <li><a href="#">E-mail - info@pedestaltechnoworld.com </a></li>
+        
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Programs</h4>
+        <ul>
+          <li><a href="#">Digital Marketing</a></li>
+          <li><a href="#">Coding & Programming</a></li>
+          <li><a href="#">Artificial Intelligence(AI)</a></li>
+          <li><a href="#">Business Development</a></li>
+          <li><a href="#">Data sciences</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">FAQ's</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <!-- POPULAR COURSES -->
+    <div class="course-section">
+      <h4>Top Learning Tracks</h4>
+      <div class="course-links">
+        <a href="#">Digital Marketing Course</a><span>|</span>
+        <a href="#">Coding & Programming</a><span>|</span>
+        <a href="#">Artificial Intelligence(AI)</a><span>|</span>
+        <a href="#">Business Development</a><span>|</span>
+        <a href="#">Data Science</a><span>|</span>
+        <a href="#">Machine Learning</a><span>|</span>
+        <a href="#">UI/UX Design</a>
+         <a href="#">Full Stack Development</a>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+   
+
+    <div class="footer-bottom">
+      © 2026 Pedestal Ed Tech. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  console.log("Footer loaded successfully");
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
